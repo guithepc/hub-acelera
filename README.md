@@ -18,6 +18,23 @@ The interface text is in Portuguese.
 
 ![The gallery view, with project cards ordered by GitHub stars](docs/readme/gallery.jpg)
 
+## Projects on the page
+
+| Project | Author | Link |
+| --- | --- | --- |
+| Money Flow | Guilherme Pessoa | https://landing-page-money-flow.vercel.app |
+| Octo | Lucas Marujo | https://octo.marujo.dev |
+| XanaScript | Flavio Luiz | https://xanascript.xyz |
+| Acelera Globe | Guilherme Pessoa | https://resultados.aceleradev.com.br |
+| StudyRats | Elson Reis | https://studyrats-vert.vercel.app |
+| Acelera Commits | Luanderson | https://acelera-commits.luanderson.dev.br |
+| Instablock | Lucas Marujo | https://acelera.marujo.dev |
+| Screen | Willian Figueiredo | http://screen.willradoux.com/sobre |
+| Acelera Lê! | Pablo Soares and Lucas Bizoni | https://acelera-le.vercel.app |
+| Plano de Carreira 3.0 | Guilherme Pessoa | https://plano.aceleradev.com.br |
+
+To list your own project, see "Add a project" below.
+
 ## How it is built
 
 The site is one HTML file, `site/index.html`, with its CSS and JavaScript inline. There is no build step.
@@ -26,6 +43,18 @@ The site is one HTML file, `site/index.html`, with its CSS and JavaScript inline
 - Planet textures are drawn on a canvas at load time. Earth uses two image files in `site/tex/`.
 - Project screenshots are in `site/covers/`.
 - The fonts are Saira Condensed and JetBrains Mono, from Google Fonts.
+
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| `site/index.html` | The whole site: markup, CSS and JavaScript. |
+| `site/covers/` | One screenshot per project. |
+| `site/tex/` | Earth surface and cloud textures. |
+| `deploy/` | Dockerfile and nginx configuration for the container. |
+| `compose.yml` | Compose service with the Traefik labels. |
+| `docs/readme/` | Images used in this README. |
+| `src/`, `content/`, `e2e/` | The earlier Next.js version. See the section below. |
 
 ## Run it locally
 
@@ -69,7 +98,7 @@ Notes on the fields:
 
 The site runs as an nginx container behind Traefik. `deploy/site.Dockerfile` copies `site/` into the image.
 
-On the server, inside the repository folder:
+The server runs the `main` branch. On the server, inside the repository folder:
 
 ```bash
 git pull
