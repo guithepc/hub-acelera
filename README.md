@@ -107,12 +107,13 @@ docker compose up -d --build
 
 Compose reads these variables from a `.env` file in the same folder:
 
-| Variable               | Purpose                                     | Default       |
-| ---------------------- | ------------------------------------------- | ------------- |
-| `HUB_DOMAIN`           | Public domain of the site. Required.        | none          |
-| `TRAEFIK_NETWORK`      | External Docker network Traefik listens on. | `traefik`     |
-| `TRAEFIK_ENTRYPOINT`   | Traefik HTTPS entrypoint.                   | `websecure`   |
-| `TRAEFIK_CERTRESOLVER` | Traefik certificate resolver.               | `letsencrypt` |
+| Variable               | Purpose                                     | Default                          |
+| ---------------------- | ------------------------------------------- | -------------------------------- |
+| `HUB_DOMAIN`           | Public domain of the site. Required.        | none                             |
+| `TRAEFIK_NETWORK`      | External Docker network Traefik listens on. | `traefik`                        |
+| `TRAEFIK_ENTRYPOINT`   | Traefik HTTPS entrypoint.                   | `websecure`                      |
+| `TRAEFIK_CERTRESOLVER` | Traefik certificate resolver.               | `letsencrypt`                    |
+| `TRAEFIK_MIDDLEWARES`  | Traefik middlewares on the router.          | `ratelimit@file,secheaders@file` |
 
 Point the DNS record of the domain at the server before the first `docker compose up`. Traefik requests the certificate as soon as the container starts.
 

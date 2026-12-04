@@ -13,6 +13,8 @@ services:
       - traefik.http.routers.hub-acelera.rule=Host(`${HUB_DOMAIN:?defina HUB_DOMAIN, por exemplo hub.aceleradev.com.br}`)
       - traefik.http.routers.hub-acelera.entrypoints=${TRAEFIK_ENTRYPOINT:-websecure}
       - traefik.http.routers.hub-acelera.tls.certresolver=${TRAEFIK_CERTRESOLVER:-letsencrypt}
+      # Same protection as the other front-ends on the VPS: Traefik rate limit and security headers.
+      - traefik.http.routers.hub-acelera.middlewares=${TRAEFIK_MIDDLEWARES:-ratelimit@file,secheaders@file}
       - traefik.http.services.hub-acelera.loadbalancer.server.port=80
 
 networks:
