@@ -20,18 +20,19 @@ The interface text is in Portuguese.
 
 ## Projects on the page
 
-| Project               | Author                        | Link                                       |
-| --------------------- | ----------------------------- | ------------------------------------------ |
-| Money Flow            | Guilherme Pessoa              | https://landing-page-money-flow.vercel.app |
-| Octo                  | Lucas Marujo                  | https://octo.marujo.dev                    |
-| XanaScript            | Flavio Luiz                   | https://xanascript.xyz                     |
-| Acelera Globe         | Guilherme Pessoa              | https://resultados.aceleradev.com.br       |
-| StudyRats             | Elson Reis                    | https://studyrats-vert.vercel.app          |
-| Acelera Commits       | Luanderson                    | https://acelera-commits.luanderson.dev.br  |
-| Instablock            | Lucas Marujo                  | https://acelera.marujo.dev                 |
-| Screen                | Willian Figueiredo            | http://screen.willradoux.com/sobre         |
-| Acelera Lê!           | Pablo Soares and Lucas Bizoni | https://acelera-le.vercel.app              |
-| Plano de Carreira 3.0 | Guilherme Pessoa              | https://plano.aceleradev.com.br            |
+| Project               | Author                        | Link                                              |
+| --------------------- | ----------------------------- | ------------------------------------------------- |
+| Money Flow            | Guilherme Pessoa              | https://landing-page-money-flow.vercel.app        |
+| Octo                  | Lucas Marujo                  | https://octo.marujo.dev                           |
+| XanaScript            | Flavio Luiz                   | https://xanascript.xyz                            |
+| Acelera Globe         | Guilherme Pessoa              | https://resultados.aceleradev.com.br              |
+| StudyRats             | Elson Reis                    | https://studyrats-vert.vercel.app                 |
+| Acelera Commits       | Luanderson                    | https://acelera-commits.luanderson.dev.br         |
+| Instablock            | Lucas Marujo                  | https://acelera.marujo.dev                        |
+| Screen                | Willian Figueiredo            | http://screen.willradoux.com/sobre                |
+| Acelera Lê!           | Pablo Soares and Lucas Bizoni | https://acelera-le.vercel.app                     |
+| Ecoa                  | Vinicius Pereira              | https://github.com/Vinizeira/ecoa/releases/latest |
+| Plano de Carreira 3.0 | Guilherme Pessoa              | https://plano.aceleradev.com.br                   |
 
 To list your own project, see "Add a project" below.
 
